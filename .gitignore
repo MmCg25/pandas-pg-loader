@@ -2,3 +2,4 @@
 __pycache__
 *.pyc
 .venv/
+pandas_pg_loader.egg-info/
