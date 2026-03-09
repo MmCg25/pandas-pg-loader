@@ -1,0 +1,12 @@
+README.md
+license
+pyproject.toml
+src/pandas_pg_loader.egg-info/PKG-INFO
+src/pandas_pg_loader.egg-info/SOURCES.txt
+src/pandas_pg_loader.egg-info/dependency_links.txt
+src/pandas_pg_loader.egg-info/requires.txt
+src/pandas_pg_loader.egg-info/top_level.txt
+src/pgloader_utils/__init__.py
+src/pgloader_utils/connection.py
+src/pgloader_utils/loader.py
+src/pgloader_utils/schema.py

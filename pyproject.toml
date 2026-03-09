@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pandas-pg-loader"
+version = "0.1.0"
+description = "Utility toolkit for loading pandas DataFrames into PostgreSQL tables."
+readme = "README.MD"
+requires-python = ">=3.9"
+license = {file = "license"}
+
+authors = [{name = "Marcos Marcelino Carrillo Garcia"}]
+
+dependencies = ["pandas>=2.0", "psycopg2-binary>=2.9", "python-dotenv>=1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
